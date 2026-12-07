@@ -13,23 +13,70 @@ body {
     width: 512px;
     font-family: "DM Sans", sans-serif;
     font-optical-sizing: auto;
-    font-weight: weight;
-    font-style: normal;
-    background-color: blue;
+    font-weight: 400;
+    font-style: bold;
+    line-height: normal;
+    background-color: darkblue;
     color: white;
 }
 
 .banner {
     background-size: cover;
     background-position: center;
-    width: 512px;
-    height: 200px;
+    width: 100%;
 }
 
 .title {
     font-family: "Sigmar", sans-serif;
     font-weight: 400;
-    font-style: normal;
+    font-style: bold;
+    line-height: 1.05;
+    text-transform: uppercase;
+    text-align: balance;
+    max-width: 340px;
+    margin: 0 auto;
+    padding: 80px 30px 20px 30px;
+    text-align: center;
 }
 
-.first {}
+.intro {
+    text-align: center;
+    margin: 0 auto;
+    padding: 0 30px 30px 30px;
+    max-width: 400px;
+    font-weight: 200px;
+}
+
+.button1 {
+    background-color: white;
+    border: 1px solid white;
+    color: black;
+    align-items: center;
+    text-align: center;
+    border-radius: 12px;
+    margin: 0 auto;
+    padding: 10px 30px 10px 30px;
+    width: 340px;
+    position: relative;
+    text-decoration: none;
+
+
+}
+
+
+.button2 {
+    position: relative;
+    margin: 0 auto;
+    margin-top: 10px;
+    border-radius: 12px;
+    padding: 10px 30px 10px 30px;
+    background-color: slateblue;
+    color: white;
+    text-align: center;
+    align-items: center;
+    width: 340px;
+    border-top: 40px;
+    text-decoration: none;
+
+
+}
