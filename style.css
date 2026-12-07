@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+.debug {
+    border: 1px solid red;
+}
+
+body {
+    width: 512px;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    background-color: blue;
+    color: white;
+}
+
+.banner {
+    background-size: cover;
+    background-position: center;
+    width: 512px;
+    height: 200px;
+}
+
+.title {
+    font-family: "Sigmar", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.first {}
