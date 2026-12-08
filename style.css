@@ -94,7 +94,14 @@ i {
     text-align: left;
     border-radius: 30px;
     position: relative;
+}
 
+.cube {
+    position: absolute;
+    top: -40px;
+    left: 40px;
+    width: 80px;
+    height: auto;
 }
 
 .card2 {
@@ -107,6 +114,14 @@ i {
     border-radius: 30px;
     position: relative;
 
+}
+
+.eyes {
+    position: absolute;
+    top: -40px;
+    left: 40px;
+    width: 80px;
+    height: auto;
 }
 
 .titledemo {
